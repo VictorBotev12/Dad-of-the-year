@@ -741,7 +741,7 @@ MonoBehaviour:
   body: {fileID: 1331007506}
   input: {fileID: 1331007508}
   speed: 7
-  jumpStrength: 20
+  jumpStrength: 10
   facingDirection: 1
   groundCheck: {fileID: 1804801329}
   groundCheckRadius: 0.5

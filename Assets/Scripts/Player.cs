@@ -63,16 +63,16 @@ public class Player : MonoBehaviour
         if(jumpIsPressed == true && isGrounded)
         {
             body.linearVelocity = new Vector2(body.linearVelocity.x, jumpStrength);
-            jumpIsPressed = false;
             jumpIsReleased = false;
         }
-        else if(jumpIsReleased && !isGrounded)
+        if(jumpIsReleased)
         {
             if(body.linearVelocity.y > 0){
-                body.linearVelocity = new Vector2(body.linearVelocity.x, 0);
+                body.linearVelocity = new Vector2(body.linearVelocity.x, body.linearVelocity.y / 2);
             }
             jumpIsReleased = false;
         }
+        jumpIsPressed = false;
     }
 
     public void OnMove(InputValue value)
