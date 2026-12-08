@@ -740,9 +740,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player
   body: {fileID: 1331007506}
   input: {fileID: 1331007508}
+  facingDirection: 1
   speed: 7
   jumpStrength: 10
-  facingDirection: 1
+  normalGravity: 5
+  jumpGravity: 6
+  fallGravity: 7
+  jumpCutStrength: 0.5
   groundCheck: {fileID: 1804801329}
   groundCheckRadius: 0.5
   groundLayer:

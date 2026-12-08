@@ -5,11 +5,18 @@ public class Player : MonoBehaviour
 {
     public Rigidbody2D body;
     public PlayerInput input;
-  
 
+
+    public int facingDirection = 1;
+
+    //Movement variables
     public float speed;
     public float jumpStrength;
-    public int facingDirection = 1;
+    public float normalGravity;
+    public float jumpGravity;
+    public float fallGravity;
+    public float jumpCutStrength;
+  
 
     //Grounded check variabls
     public Transform groundCheck;
@@ -22,6 +29,10 @@ public class Player : MonoBehaviour
     public bool jumpIsPressed;
     public bool jumpIsReleased;
 
+    void Start()
+    {
+        body.gravityScale = normalGravity;
+    }
 
     void Update()
     {
@@ -33,6 +44,7 @@ public class Player : MonoBehaviour
         HandleMove();
         HandleJump();
         CheckGrounded();
+        ApplyVariableGravity();
     }
 
     void FlipSprite()
@@ -47,6 +59,23 @@ public class Player : MonoBehaviour
         }
         transform.localScale = new Vector3(facingDirection, 1, 1);
     }
+
+    void ApplyVariableGravity()
+    {
+        if(body.linearVelocity.y < -0.1f)
+        {
+            body.gravityScale = fallGravity;
+        }
+        else if(body.linearVelocity.y > 0.1f)
+        {
+            body.gravityScale = jumpGravity;
+        }
+        else
+        {
+            body.gravityScale = normalGravity;
+        }
+    }
+
 
     void CheckGrounded()
     {
@@ -68,7 +97,7 @@ public class Player : MonoBehaviour
         if(jumpIsReleased)
         {
             if(body.linearVelocity.y > 0){
-                body.linearVelocity = new Vector2(body.linearVelocity.x, body.linearVelocity.y / 2);
+                body.linearVelocity = new Vector2(body.linearVelocity.x, body.linearVelocity.y * jumpCutStrength);
             }
             jumpIsReleased = false;
         }
