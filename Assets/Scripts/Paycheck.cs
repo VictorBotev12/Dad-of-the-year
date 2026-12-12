@@ -1,7 +1,12 @@
 using NUnit.Framework;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
-
+//The amount of hours spent on something so easy should be illegal. 
+// I even tried checking with playerinput somehow. 
+// For future me, remember the no1 rule in programming - IF IT WORKS DO NOT TOUCH IT NO MATTER WHAT!!!!
+//IT WAS BECAUSE I USED BOX COLLIDER INSTEAD OF BOX COLLIDER2D?!?!?!
+//This is hell.
 [System.Serializable]
 public class Paycheck : MonoBehaviour
 {
@@ -18,20 +23,29 @@ public class Paycheck : MonoBehaviour
 
     void Update()
     {
-        //collidesWithPlayer();
         if(isColliding && (!isCollected))
         {
-            collectPaycheck();
+            CollectPaycheck();
         }
     }
 
-    public void collidesWithPlayer(Collision collision)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
-        isColliding = collision.gameObject == player;
+        if(!(collision.GetComponentInParent<Player>() == null)){
+            isColliding = true;
+        }
+    }
+
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if(!(collision.GetComponentInParent<Player>() == null)){
+            isColliding = false;
+        }
     }
     
-    public void collectPaycheck(){
+    public void CollectPaycheck(){
         currentSprite = collectedSprite;
         isCollected = true;
+        player.recieveMoney();
     }
 }

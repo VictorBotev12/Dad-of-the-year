@@ -9,6 +9,8 @@ public class Player : MonoBehaviour
 
     public int facingDirection = 1;
 
+    public int money = 100;
+
     //Movement variables
     public float speed;
     public float jumpStrength;
@@ -58,6 +60,11 @@ public class Player : MonoBehaviour
             facingDirection = -1;
         }
         transform.localScale = new Vector3(facingDirection, 1, 1);
+    }
+
+    public void recieveMoney()
+    {
+        money += 1200;
     }
 
     void ApplyVariableGravity()
