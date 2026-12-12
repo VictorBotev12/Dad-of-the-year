@@ -18,7 +18,7 @@ public class Paycheck : MonoBehaviour
 
     void Update()
     {
-        collidesWithPlayer();
+        //collidesWithPlayer();
         if(isColliding && (!isCollected))
         {
             collectPaycheck();
