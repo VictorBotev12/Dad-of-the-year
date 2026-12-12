@@ -46,6 +46,6 @@ public class Paycheck : MonoBehaviour
     public void CollectPaycheck(){
         currentSprite = collectedSprite;
         isCollected = true;
-        player.recieveMoney();
+        player.RecieveMoney();
     }
 }

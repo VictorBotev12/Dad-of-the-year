@@ -34,6 +34,7 @@ public class Player : MonoBehaviour
     void Start() 
     {
         body.gravityScale = normalGravity;
+        InvokeRepeating("LoseMoney", 2f, 1f);
     }
 
     void Update()
@@ -62,9 +63,13 @@ public class Player : MonoBehaviour
         transform.localScale = new Vector3(facingDirection, 1, 1);
     }
 
-    public void recieveMoney()
+    public void RecieveMoney()
     {
         money += 1200;
+    }
+
+    private void LoseMoney(){
+        money -= 10;
     }
 
     void ApplyVariableGravity()
