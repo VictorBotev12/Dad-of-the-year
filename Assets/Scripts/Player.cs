@@ -10,6 +10,7 @@ public class Player : MonoBehaviour
     public int facingDirection = 1;
 
     public int money = 100;
+    public int crankLevel = 0;
 
     //Movement variables
     public float speed;
@@ -63,9 +64,12 @@ public class Player : MonoBehaviour
         transform.localScale = new Vector3(facingDirection, 1, 1);
     }
 
-    public void RecieveMoney()
+    public void RecievePaycheck()
     {
+        speed += 4;
         money += 1200;
+        jumpStrength += 3f;
+        crankLevel += 1;
     }
 
     private void LoseMoney(){

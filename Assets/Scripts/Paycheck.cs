@@ -11,14 +11,14 @@ using UnityEngine.UI;
 public class Paycheck : MonoBehaviour
 {
     private bool isCollected = false;
-    public Image uncollectedSprite;
-    public Image collectedSprite;
-    public Image currentSprite;
+    public Sprite uncollectedSprite;
+    public Sprite collectedSprite;
+    public SpriteRenderer currentSprite;
     public Player player;
     public bool isColliding;
 
     void Start(){
-        currentSprite = uncollectedSprite;
+        currentSprite.sprite = uncollectedSprite;
     }
 
     void Update()
@@ -44,8 +44,8 @@ public class Paycheck : MonoBehaviour
     }
     
     public void CollectPaycheck(){
-        currentSprite = collectedSprite;
+        currentSprite.sprite = collectedSprite;
         isCollected = true;
-        player.RecieveMoney();
+        player.RecievePaycheck();
     }
 }

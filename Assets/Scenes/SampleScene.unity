@@ -225,9 +225,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 485102a25b2782143ba33cdfad260813, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paycheck
-  uncollectedSprite: {fileID: 0}
-  collectedSprite: {fileID: 0}
-  currentSprite: {fileID: 0}
+  uncollectedSprite: {fileID: 8166710274925509176, guid: 1007d355ea7a7264cbd0f7449ba30ff9, type: 3}
+  collectedSprite: {fileID: -6099873399732076034, guid: d96803bd97adaec41a2ea1d2a4caaf8c, type: 3}
+  currentSprite: {fileID: 237345325}
   player: {fileID: 1331007509}
   isColliding: 0
 --- !u!61 &237345328
@@ -932,6 +932,7 @@ MonoBehaviour:
   input: {fileID: 1331007508}
   facingDirection: 1
   money: 100
+  crankLevel: 0
   speed: 10
   jumpStrength: 25
   normalGravity: 5
