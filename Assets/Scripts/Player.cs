@@ -29,7 +29,7 @@ public class Player : MonoBehaviour
     public bool jumpIsPressed;
     public bool jumpIsReleased;
 
-    void Start()
+    void Start() 
     {
         body.gravityScale = normalGravity;
     }
