@@ -10471,7 +10471,7 @@ MonoBehaviour:
   body: {fileID: 1331007506}
   input: {fileID: 1331007508}
   facingDirection: 1
-  money: 100
+  money: 1000
   crankLevel: 0
   speed: 10
   jumpStrength: 25
