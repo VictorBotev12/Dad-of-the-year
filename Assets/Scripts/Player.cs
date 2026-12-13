@@ -1,7 +1,7 @@
-
-
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
+
 
 public class Player : MonoBehaviour
 {
@@ -51,6 +51,7 @@ public class Player : MonoBehaviour
         HandleJump();
         CheckGrounded();
         ApplyVariableGravity();
+        CheckDeath();
     }
 
     void FlipSprite()
@@ -66,6 +67,14 @@ public class Player : MonoBehaviour
         transform.localScale = new Vector3(facingDirection, 1, 1);
     }
 
+    private void CheckDeath()
+    {
+        if(money <= 0)
+        {
+            SceneManager.LoadScene("ba");
+        }
+    }
+
     public void RecievePaycheck()
     {
         speed += 4;
@@ -75,7 +84,7 @@ public class Player : MonoBehaviour
     }
 
     private void LoseMoney(){
-        money -= 10;
+        money -= 75;
     }
 
     void ApplyVariableGravity()
