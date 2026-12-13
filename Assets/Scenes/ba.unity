@@ -296,8 +296,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 485102a25b2782143ba33cdfad260813, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paycheck
-  uncollectedSprite: {fileID: 5088316998373936774, guid: 7a251b771a4b75a41b9c358b2075b768, type: 3}
-  collectedSprite: {fileID: -855298285791758126, guid: 06cdc4dce5d506b418bac9efeaa2c76c, type: 3}
+  uncollectedSprite: {fileID: 2057380155880647185, guid: be91bf4a1fffa9844a8355eac89d647a, type: 3}
+  collectedSprite: {fileID: -3288560456096948195, guid: f2649b966e6c26042ae770467253e588, type: 3}
   currentSprite: {fileID: 167826920}
   player: {fileID: 1331007509}
   isColliding: 0
@@ -453,8 +453,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 485102a25b2782143ba33cdfad260813, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paycheck
-  uncollectedSprite: {fileID: 5088316998373936774, guid: 7a251b771a4b75a41b9c358b2075b768, type: 3}
-  collectedSprite: {fileID: -855298285791758126, guid: 06cdc4dce5d506b418bac9efeaa2c76c, type: 3}
+  uncollectedSprite: {fileID: 2057380155880647185, guid: be91bf4a1fffa9844a8355eac89d647a, type: 3}
+  collectedSprite: {fileID: -3288560456096948195, guid: f2649b966e6c26042ae770467253e588, type: 3}
   currentSprite: {fileID: 197337888}
   player: {fileID: 1331007509}
   isColliding: 0
@@ -749,8 +749,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 485102a25b2782143ba33cdfad260813, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paycheck
-  uncollectedSprite: {fileID: 5088316998373936774, guid: 7a251b771a4b75a41b9c358b2075b768, type: 3}
-  collectedSprite: {fileID: -855298285791758126, guid: 06cdc4dce5d506b418bac9efeaa2c76c, type: 3}
+  uncollectedSprite: {fileID: 2057380155880647185, guid: be91bf4a1fffa9844a8355eac89d647a, type: 3}
+  collectedSprite: {fileID: -3288560456096948195, guid: f2649b966e6c26042ae770467253e588, type: 3}
   currentSprite: {fileID: 209043697}
   player: {fileID: 1331007509}
   isColliding: 0
@@ -920,8 +920,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 485102a25b2782143ba33cdfad260813, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paycheck
-  uncollectedSprite: {fileID: 5088316998373936774, guid: 7a251b771a4b75a41b9c358b2075b768, type: 3}
-  collectedSprite: {fileID: -855298285791758126, guid: 06cdc4dce5d506b418bac9efeaa2c76c, type: 3}
+  uncollectedSprite: {fileID: 2057380155880647185, guid: be91bf4a1fffa9844a8355eac89d647a, type: 3}
+  collectedSprite: {fileID: -3288560456096948195, guid: f2649b966e6c26042ae770467253e588, type: 3}
   currentSprite: {fileID: 237345325}
   player: {fileID: 1331007509}
   isColliding: 0
@@ -8708,8 +8708,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 485102a25b2782143ba33cdfad260813, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paycheck
-  uncollectedSprite: {fileID: 5088316998373936774, guid: 7a251b771a4b75a41b9c358b2075b768, type: 3}
-  collectedSprite: {fileID: -855298285791758126, guid: 06cdc4dce5d506b418bac9efeaa2c76c, type: 3}
+  uncollectedSprite: {fileID: 2057380155880647185, guid: be91bf4a1fffa9844a8355eac89d647a, type: 3}
+  collectedSprite: {fileID: -3288560456096948195, guid: f2649b966e6c26042ae770467253e588, type: 3}
   currentSprite: {fileID: 546136387}
   player: {fileID: 1331007509}
   isColliding: 0
@@ -8973,8 +8973,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 485102a25b2782143ba33cdfad260813, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paycheck
-  uncollectedSprite: {fileID: 5088316998373936774, guid: 7a251b771a4b75a41b9c358b2075b768, type: 3}
-  collectedSprite: {fileID: -855298285791758126, guid: 06cdc4dce5d506b418bac9efeaa2c76c, type: 3}
+  uncollectedSprite: {fileID: 2057380155880647185, guid: be91bf4a1fffa9844a8355eac89d647a, type: 3}
+  collectedSprite: {fileID: -3288560456096948195, guid: f2649b966e6c26042ae770467253e588, type: 3}
   currentSprite: {fileID: 661569370}
   player: {fileID: 1331007509}
   isColliding: 0
@@ -9222,8 +9222,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 485102a25b2782143ba33cdfad260813, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paycheck
-  uncollectedSprite: {fileID: 5088316998373936774, guid: 7a251b771a4b75a41b9c358b2075b768, type: 3}
-  collectedSprite: {fileID: -855298285791758126, guid: 06cdc4dce5d506b418bac9efeaa2c76c, type: 3}
+  uncollectedSprite: {fileID: 2057380155880647185, guid: be91bf4a1fffa9844a8355eac89d647a, type: 3}
+  collectedSprite: {fileID: -3288560456096948195, guid: f2649b966e6c26042ae770467253e588, type: 3}
   currentSprite: {fileID: 892460964}
   player: {fileID: 1331007509}
   isColliding: 0
@@ -9706,8 +9706,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 485102a25b2782143ba33cdfad260813, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paycheck
-  uncollectedSprite: {fileID: 5088316998373936774, guid: 7a251b771a4b75a41b9c358b2075b768, type: 3}
-  collectedSprite: {fileID: -855298285791758126, guid: 06cdc4dce5d506b418bac9efeaa2c76c, type: 3}
+  uncollectedSprite: {fileID: 2057380155880647185, guid: be91bf4a1fffa9844a8355eac89d647a, type: 3}
+  collectedSprite: {fileID: -3288560456096948195, guid: f2649b966e6c26042ae770467253e588, type: 3}
   currentSprite: {fileID: 1107617250}
   player: {fileID: 1331007509}
   isColliding: 0
@@ -10048,8 +10048,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 485102a25b2782143ba33cdfad260813, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paycheck
-  uncollectedSprite: {fileID: 5088316998373936774, guid: 7a251b771a4b75a41b9c358b2075b768, type: 3}
-  collectedSprite: {fileID: -855298285791758126, guid: 06cdc4dce5d506b418bac9efeaa2c76c, type: 3}
+  uncollectedSprite: {fileID: 2057380155880647185, guid: be91bf4a1fffa9844a8355eac89d647a, type: 3}
+  collectedSprite: {fileID: -3288560456096948195, guid: f2649b966e6c26042ae770467253e588, type: 3}
   currentSprite: {fileID: 1148744514}
   player: {fileID: 1331007509}
   isColliding: 0
@@ -10553,8 +10553,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 485102a25b2782143ba33cdfad260813, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paycheck
-  uncollectedSprite: {fileID: 5088316998373936774, guid: 7a251b771a4b75a41b9c358b2075b768, type: 3}
-  collectedSprite: {fileID: -855298285791758126, guid: 06cdc4dce5d506b418bac9efeaa2c76c, type: 3}
+  uncollectedSprite: {fileID: 2057380155880647185, guid: be91bf4a1fffa9844a8355eac89d647a, type: 3}
+  collectedSprite: {fileID: -3288560456096948195, guid: f2649b966e6c26042ae770467253e588, type: 3}
   currentSprite: {fileID: 1569465804}
   player: {fileID: 1331007509}
   isColliding: 0
@@ -11024,8 +11024,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 485102a25b2782143ba33cdfad260813, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Paycheck
-  uncollectedSprite: {fileID: 5088316998373936774, guid: 7a251b771a4b75a41b9c358b2075b768, type: 3}
-  collectedSprite: {fileID: -855298285791758126, guid: 06cdc4dce5d506b418bac9efeaa2c76c, type: 3}
+  uncollectedSprite: {fileID: 2057380155880647185, guid: be91bf4a1fffa9844a8355eac89d647a, type: 3}
+  collectedSprite: {fileID: -3288560456096948195, guid: f2649b966e6c26042ae770467253e588, type: 3}
   currentSprite: {fileID: 2092216252}
   player: {fileID: 1331007509}
   isColliding: 0
