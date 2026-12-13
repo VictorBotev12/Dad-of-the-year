@@ -8697,7 +8697,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 2, z: -10}
+  m_LocalPosition: {x: 0, y: 2.62, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9651,6 +9651,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1060609498}
   - component: {fileID: 1060609499}
+  - component: {fileID: 1060609500}
   m_Layer: 0
   m_Name: Sprite
   m_TagString: Untagged
@@ -9722,8 +9723,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.90943396, g: 0, b: 0, a: 1}
+  m_Sprite: {fileID: 2335413334521252836, guid: 8eabee2786942454d8d3a90edfa94f92, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -9733,6 +9734,28 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!95 &1060609500
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1060609497}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f15f1f4b4a5f6094bb6bcb1f9ba27dc6, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1107617246
 GameObject:
   m_ObjectHideFlags: 0
@@ -10354,7 +10377,7 @@ Transform:
   m_GameObject: {fileID: 1331007504}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0.62, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -10423,8 +10446,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0077145696, y: -0.00771451}
-  m_Size: {x: 0.7005781, y: 1.0771456}
+  m_Offset: {x: 0.13714343, y: 0.066465735}
+  m_Size: {x: 0.9902941, y: 2.2917292}
   m_Direction: 0
 --- !u!114 &1331007508
 MonoBehaviour:
@@ -10470,6 +10493,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player
   body: {fileID: 1331007506}
   input: {fileID: 1331007508}
+  animator: {fileID: 1060609500}
   facingDirection: 1
   money: 1000
   crankLevel: 0
@@ -10839,7 +10863,7 @@ Transform:
   m_GameObject: {fileID: 1653457741}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 2, z: -10}
+  m_LocalPosition: {x: 0, y: 2.62, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10982,7 +11006,7 @@ Transform:
   m_GameObject: {fileID: 1804801328}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.49, z: 0}
+  m_LocalPosition: {x: 0, y: -1.03, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

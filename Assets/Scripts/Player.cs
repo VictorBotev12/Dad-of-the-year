@@ -7,9 +7,10 @@ public class Player : MonoBehaviour
 {
     public Rigidbody2D body;
     public PlayerInput input;
+    public Animator animator;
 
 
-    public int facingDirection = 1;
+    public int facingDirection = -1;
 
     public int money = 100;
     public int crankLevel = 0;
@@ -52,19 +53,27 @@ public class Player : MonoBehaviour
         CheckGrounded();
         ApplyVariableGravity();
         CheckDeath();
+        HandleAnimations();
     }
 
     void FlipSprite()
     {
         if(body.linearVelocity.x > 0.01)
         {
-            facingDirection = 1;
+            facingDirection = -1;
         }
         else if(body.linearVelocity.x < -0.01)
         {
-            facingDirection = -1;
+            facingDirection = 1;
         }
         transform.localScale = new Vector3(facingDirection, 1, 1);
+    }
+
+    void HandleAnimations()
+    {
+        animator.SetBool("IsIdle", moveInput.x < 0.1f && moveInput.x > -0.1f && isGrounded);
+        animator.SetBool("IsJumping", !isGrounded);
+        animator.SetBool("IsWalking", (moveInput.x > 0.1f || moveInput.x < -0.1f) && isGrounded);
     }
 
     private void CheckDeath()
