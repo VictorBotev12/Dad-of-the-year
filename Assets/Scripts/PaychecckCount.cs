@@ -7,6 +7,6 @@ public class PaychecckCount : MonoBehaviour
     public TMP_Text moneyText;
     private void Update()
     {
-        moneyText.text = "Money:$" + player.money + "\nCrank lvl:" + player.crankLevel;
+        moneyText.text = "Money:$" + player.money + "\nCra(n/c)k lvl:" + player.crankLevel;
     }
 }
